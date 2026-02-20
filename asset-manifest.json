@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/greeting-app/static/css/main.bde24ea8.css",
+    "main.js": "/greeting-app/static/js/main.ef5475b0.js",
+    "index.html": "/greeting-app/index.html",
+    "main.bde24ea8.css.map": "/greeting-app/static/css/main.bde24ea8.css.map",
+    "main.ef5475b0.js.map": "/greeting-app/static/js/main.ef5475b0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bde24ea8.css",
+    "static/js/main.ef5475b0.js"
+  ]
+}
